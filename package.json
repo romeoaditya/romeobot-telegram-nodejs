@@ -1,0 +1,23 @@
+{
+  "name": "telebot",
+  "version": "1.0.0",
+  "description": "telebot is a learning bot",
+  "main": "main.js",
+  "scripts": {
+    "dev": "nodemon main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "bot",
+    "telebot",
+    "romeo",
+    "bot"
+  ],
+  "author": "romeo aditya",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "node-telegram-bot-api": "^0.66.0",
+    "nodemon": "^3.1.11"
+  }
+}
